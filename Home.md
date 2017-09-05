@@ -1,1 +1,1 @@
-Welcome to the Projekt-BAI wiki!
+Witaj! Skorzystaj z menu po prawej stronie, aby dowiedzieć się więcej.
